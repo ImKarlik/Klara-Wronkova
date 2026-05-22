@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Multifunkční kalkulačka</title>
+    <script src="kalkulacka.js" type="text/javascript"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+<header><h1>Multifunkční kalkulačka</h1></header>
+<nav>
+    <a href="index.html">Kalkulačka</a>
+    <a href="jednotky.html">Jednotky</a>
+    <a href="mena.html">Měny</a>
+</nav>
+<main>
+
+    <h2>Základní kalkulačka</h2>
+
+    <input type="number" id="a" placeholder="Zadej první číslo">
+    <input type="number" id="b" placeholder="Zadej druhé číslo">
+
+    <button onclick="scitani()">Sčítání</button>
+    <button onclick="odcitej()">Odčítání</button>
+    <button onclick="nasob()">Násobení</button>
+    <button onclick="del()">Dělení</button>
+    <button onclick="mocni()">Mocněni</button>
+    <button onclick="odmocni()">Odmocnění</button>
+    <p id="vysledek"></p>
+
+</main>
+<footer> <p>&copy 2.A Klára Wronková 2026 školní projekt</p></footer>
+</body>
+</html>

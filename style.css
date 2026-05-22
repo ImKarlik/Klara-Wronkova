@@ -1,0 +1,77 @@
+
+body {
+    font-family: Century;
+    background-color: lightslategray;
+    margin: 0;
+}
+
+header {
+    font-family: Candara;
+    background-color: darkslateblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: indigo;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a:hover {
+    background-color: rebeccapurple;
+    text-decoration: none;
+
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+main {
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+    background-color: aliceblue;
+    border-radius: 10px;
+
+}
+
+input, select, button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+button {
+    background-color: deeppink;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+button:hover {
+    background-color: darkmagenta;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Multifunkční kalkulačka</title>
+    <script src="mena.js" type="text/javascript"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+<header><h1>Multifunkční kalkulačka</h1></header>
+<nav>
+    <a href="index.html">Kalkulačka</a>
+    <a href="jednotky.html">Jednotky</a>
+    <a href="mena.html">Měny</a>
+</nav>
+<main>
+
+    <h2>Převod měn</h2>
+
+    <input type="number" id="castka" placeholder="Zadej částku">
+
+    <select id="z">
+        <option>CZK</option>
+        <option>EUR</option>
+        <option>USD</option>
+        <option>GBP</option>
+        <option>JPY</option>
+    </select>
+
+    <select id="na">
+        <option>CZK</option>
+        <option>EUR</option>
+        <option>USD</option>
+        <option>GBP</option>
+        <option>JPY</option>
+    </select>
+
+    <button onclick="prevestMenu()">Převést</button>
+
+    <p id="vysledek"></p>
+
+
+</main>
+<footer> <p>&copy; 2.A Klára Wronková 2026 školní projekt</p></footer>
+</body>
+</html>
